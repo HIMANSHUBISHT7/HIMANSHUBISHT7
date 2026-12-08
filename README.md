@@ -7,6 +7,9 @@ I build full-stack and AI-powered applications in Python and JavaScript, and I p
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
+| [Question paper generator](https://github.com/HIMANSHUBISHT7/paper) | Writes an exam paper from a syllabus using the Gemini API | Node.js, Express |
+| [Plant disease detection](https://github.com/HIMANSHUBISHT7/plant-disease) | Classifies a leaf photo into three diseases | Python, Keras, Streamlit |
+| [Course recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) | Suggests similar courses from a title or keyword | Python, Streamlit |
 | [Elderly-Assistant](https://github.com/HIMANSHUBISHT7/Elderly-Assistant) | Prototype voice assistant for elders: chat UI, text-to-speech, medication reminders | Python, Flask |
 | [C-Programs](https://github.com/HIMANSHUBISHT7/C-Programs) | 167 C programs: search, sort and graph algorithms plus fundamentals | C |
 | [CodeSoft-Java](https://github.com/HIMANSHUBISHT7/CodeSoft-Java) | Five Java internship tasks: guessing game, grade calculator, ATM, quiz, course registration | Java |
