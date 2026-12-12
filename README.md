@@ -15,7 +15,8 @@ I build full-stack and AI-powered applications in Python and JavaScript, and I p
 | [C-Programs](https://github.com/HIMANSHUBISHT7/C-Programs) | 167 C programs: search, sort and graph algorithms plus fundamentals | C |
 | [CodeSoft-Java](https://github.com/HIMANSHUBISHT7/CodeSoft-Java) | Five Java internship tasks: guessing game, grade calculator, ATM, quiz, course registration | Java |
 
-I also do AI/LLM document-processing work professionally; that code is private.
+## Professional work (private code)
+At PlanCover.com I work on tools that turn insurance policy documents into structured, checkable data, using Python, PDF processing and LLM APIs: Group Medical (GMC), Group Personal Accident (GPA), Group Term Life (GTL) and Liability.
 
 ## Practice
 Solving data-structures and algorithms problems on [LeetCode](https://leetcode.com/u/user0886uG/) (600+ solved).
