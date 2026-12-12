@@ -7,6 +7,7 @@ I build full-stack and AI-powered applications in Python and JavaScript, and I p
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
+| [Policy document extraction](https://github.com/HIMANSHUBISHT7/policy-document-extraction) | Turns insurance policy PDFs into structured JSON, keeping the source text behind each value | Python, PyMuPDF, LLM APIs |
 | [Question paper generator](https://github.com/HIMANSHUBISHT7/paper) | Writes an exam paper from a syllabus using the Gemini API | Node.js, Express |
 | [Plant disease detection](https://github.com/HIMANSHUBISHT7/plant-disease) | Classifies a leaf photo into three diseases | Python, Keras, Streamlit |
 | [Course recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) | Suggests similar courses from a title or keyword | Python, Streamlit |
