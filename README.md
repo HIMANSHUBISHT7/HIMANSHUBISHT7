@@ -2,12 +2,15 @@
 
 AI/LLM Engineer Intern at [PlanCover.com](https://plancover.com), studying at College of Engineering Roorkee (COER), India.
 
+**Website:** https://himanshubisht7.github.io
+
 I build full-stack and AI-powered applications in Python and JavaScript, and I practise data structures and algorithms regularly.
 
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
 | [Policy document extraction](https://github.com/HIMANSHUBISHT7/policy-document-extraction) | Turns insurance policy PDFs into structured JSON, keeping the source text behind each value | Python, PyMuPDF, LLM APIs |
+| [Temperature converter](https://himanshubisht7.github.io/temperature-convoter/) (live demo) | Celsius and Fahrenheit converter that handles bad input | HTML, CSS, JavaScript |
 | [Question paper generator](https://github.com/HIMANSHUBISHT7/paper) | Writes an exam paper from a syllabus using the Gemini API | Node.js, Express |
 | [Plant disease detection](https://github.com/HIMANSHUBISHT7/plant-disease) | Classifies a leaf photo into three diseases | Python, Keras, Streamlit |
 | [Course recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) | Suggests similar courses from a title or keyword | Python, Streamlit |
