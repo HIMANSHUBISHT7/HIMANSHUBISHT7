@@ -9,6 +9,7 @@ I build full-stack and AI-powered applications in Python and JavaScript, and I p
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
+| [DevPulse AI](https://github.com/HIMANSHUBISHT7/devpulse) | Engineering-activity tracker that reports only what it can verify: read-only connectors, a daily plan and a weekly report | Python, FastAPI, Next.js, PostgreSQL |
 | [Policy document extraction](https://github.com/HIMANSHUBISHT7/policy-document-extraction) | Turns insurance policy PDFs into structured JSON, keeping the source text behind each value | Python, PyMuPDF, LLM APIs |
 | [Temperature converter](https://himanshubisht7.github.io/temperature-convoter/) (live demo) | Celsius and Fahrenheit converter that handles bad input | HTML, CSS, JavaScript |
 | [Question paper generator](https://github.com/HIMANSHUBISHT7/paper) | Writes an exam paper from a syllabus using the Gemini API | Node.js, Express |
