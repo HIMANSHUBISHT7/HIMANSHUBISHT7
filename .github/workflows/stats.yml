@@ -1,0 +1,23 @@
+name: Refresh profile stats
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**", ".github/workflows/stats.yml"]
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_profile.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # committed as the bot, so it does not count as your own contribution
+      - run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh profile stats"
+          git push
