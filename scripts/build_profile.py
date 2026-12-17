@@ -35,6 +35,9 @@ STACK = [
     ("Data", [("PostgreSQL", "postgresql", "#6c9bd1"), ("pandas", "pandas", "#e70488"), ("scikit-learn", "scikitlearn", "#f7931e")]),
     ("Tools & Infra", [("Docker", "docker", "#2496ed"), ("Git", "git", "#f05032"), ("GitHub Actions", "githubactions", "#4aa0ff")]),
 ]
+# (icon, headline, caption). Only things you can show proof of.
+ACHIEVEMENTS = [("code", "600+", "LeetCode problems solved"), ("globe", "4", "Live browser demos"),
+                ("layers", "DevPulse", "Full stack, with tests"), ("briefcase", "AI/LLM", "Intern at PlanCover")]
 # Restro-Maker's code was written by Replit Agent, so it is left out of "most used languages".
 EXCLUDE_REPOS = {"Restro-Maker"}
 NOT_PROGRAMMING = {"HTML", "CSS", "Jupyter Notebook", "Mako"}
@@ -46,6 +49,9 @@ MONO = "ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace
 CHAR = 0.6  # width of one monospace character, as a share of the font size
 # Small line icons drawn on a 24x24 grid
 LINES = {
+    "trophy": "M8 4h8v6a4 4 0 01-8 0zM8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 14v5M8 20h8",
+    "globe": "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3.5 4 3.5 14 0 18M12 3c-3.5 4-3.5 14 0 18",
+    "briefcase": "M4 8h16v11H4zM9 8V5h6v3M4 13h16",
     "chip": "M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4",
     "layers": "M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5",
     "robot": "M5 9h14v10H5zM12 5v4M11 4h2M9 13v1M15 13v1M9 17h6M2 12v4M22 12v4",
@@ -215,6 +221,17 @@ def about_stack(mobile):
     return document(width, height, body, f"About me: {ABOUT} Tech stack: {stack}.")
 
 
+def achievements(mobile):
+    body = []
+    for i, (glyph, value, label) in enumerate(ACHIEVEMENTS):
+        row, column = divmod(i, 2 if mobile else 4)
+        step, card = (192, 184) if mobile else (203, 193)
+        body.append(stat_card(22 + column * step, 58 + row * 104, card, glyph, value, label))
+    width, height = (420, 276) if mobile else (850, 172)
+    alt = "Achievements: " + "; ".join(f"{value} {label}" for _, value, label in ACHIEVEMENTS) + "."
+    return document(width, height, panel(8, 8, width - 16, height - 16, "trophy", "Achievements") + "".join(body), alt)
+
+
 def languages(repos):
     """Top three programming languages by code size across my own repos, plus Other."""
     sizes = {}
@@ -287,7 +304,7 @@ def stats(cards, shares, mobile):
 def stat_card(x, y, width, glyph, value, label):
     middle = x + width / 2
     return (box(x, y, width, 96, opacity=0.65) + icon(glyph, middle - 11, y + 12, 22, GREEN)
-            + text(middle, y + 62, f"{value:,}", 22, bold=True, anchor="middle")
+            + text(middle, y + 62, value if isinstance(value, str) else f"{value:,}", 22, bold=True, anchor="middle")
             + text(middle, y + 82, label, 11, DIM, anchor="middle"))
 
 
@@ -306,6 +323,7 @@ def main():
     for suffix, mobile in (("", False), ("-mobile", True)):
         files[f"header{suffix}.svg"] = header(mobile)
         files[f"about-stack{suffix}.svg"] = about_stack(mobile)
+        files[f"achievements{suffix}.svg"] = achievements(mobile)
         files[f"stats{suffix}.svg"] = stats(cards, shares, mobile)
     for name, svg in files.items():
         ET.fromstring(svg)  # a broken file would show as a broken image on the profile

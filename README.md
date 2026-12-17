@@ -10,6 +10,12 @@
 </picture>
 
 <picture>
+  <source media="(max-width: 600px)" srcset="assets/achievements-mobile.svg">
+  <img src="assets/achievements.svg" width="100%" alt="Achievements: 600+ LeetCode problems solved, 4 live browser demos, DevPulse (full stack, with tests), AI/LLM intern at PlanCover.">
+</picture>
+<p align="center"><a href="https://leetcode.com/u/user0886uG/">LeetCode profile</a> · <a href="https://himanshubisht7.github.io">Live demos</a> · <a href="https://github.com/HIMANSHUBISHT7/devpulse">DevPulse code</a></p>
+
+<picture>
   <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
   <img src="assets/stats.svg" width="100%" alt="GitHub statistics and most used programming languages, refreshed daily.">
 </picture>
@@ -35,8 +41,6 @@ At [PlanCover](https://plancover.com), I work on tools that convert insurance po
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshu-bisht-641414251/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/user0886uG/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/himanshu777777)
-[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/28876914/himanshu-bisht)
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/art/landscape-mobile.png">
