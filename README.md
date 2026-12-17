@@ -16,8 +16,8 @@ I turn real problems into working products — from engineering intelligence and
 |---|---|---|
 | [DevPulse](https://github.com/HIMANSHUBISHT7/devpulse) | Verified engineering-activity tracker with read-only platform connectors, a daily plan, and evidence-based weekly reports | FastAPI, Next.js, PostgreSQL |
 | [Policy Document Extraction](https://github.com/HIMANSHUBISHT7/policy-document-extraction) | Converts insurance PDFs into validated, traceable structured JSON | Python, PyMuPDF, Pydantic, LLM APIs |
-| [Multiple Disease Prediction](https://github.com/HIMANSHUBISHT7/multiple-disease-prediction) | Student ML app with browser-based heart disease, diabetes, and stroke demos | Python, scikit-learn, Streamlit |
-| [Course Recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) | Recommends similar courses using similarity search and fuzzy title matching | Python, pandas, scikit-learn |
+| [Multiple Disease Prediction](https://github.com/HIMANSHUBISHT7/multiple-disease-prediction) ([live demo](https://himanshubisht7.github.io/multiple-disease-prediction/)) | Student ML app with browser-based heart disease, diabetes, and stroke demos | Python, scikit-learn, Streamlit |
+| [Course Recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) ([live demo](https://himanshubisht7.github.io/course-recommendation/)) | Recommends similar courses using similarity search and fuzzy title matching | Python, pandas, scikit-learn |
 | [Elderly Assistant](https://github.com/HIMANSHUBISHT7/Elderly-Assistant) | Prototype voice assistant with chat, text-to-speech, and reminder features | Python, Flask, JavaScript |
 | [Question Paper Generator](https://github.com/HIMANSHUBISHT7/paper) | Generates exam papers from a syllabus using the Gemini API | Node.js, Express |
 
