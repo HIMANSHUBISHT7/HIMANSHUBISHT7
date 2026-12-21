@@ -27,7 +27,7 @@
 | [DevPulse](https://github.com/HIMANSHUBISHT7/devpulse) | Verified engineering-activity tracker with read-only platform connectors, a daily plan, and evidence-based weekly reports | FastAPI, Next.js, PostgreSQL |
 | [Policy Document Extraction](https://github.com/HIMANSHUBISHT7/policy-document-extraction) | Converts insurance PDFs into validated, traceable structured JSON | Python, PyMuPDF, Pydantic, LLM APIs |
 | [Multiple Disease Prediction](https://github.com/HIMANSHUBISHT7/multiple-disease-prediction) ([live demo](https://himanshubisht7.github.io/multiple-disease-prediction/)) | Explainable heart disease and diabetes models with measured accuracy, checked on other hospitals | Python, scikit-learn, Streamlit, JavaScript |
-| [Course Recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) ([live demo](https://himanshubisht7.github.io/course-recommendation/)) | Recommends similar courses using similarity search and fuzzy title matching | Python, pandas, scikit-learn |
+| [Course Recommendation](https://github.com/HIMANSHUBISHT7/course-recommendation) ([live demo](https://himanshubisht7.github.io/course-recommendation/)) | Finds similar courses with typo-tolerant search and shows the skills they share; 42% of suggestions share a hidden skill in a held-out test (random: 4%) | Python, scikit-learn, Streamlit |
 | [Elderly Assistant](https://github.com/HIMANSHUBISHT7/Elderly-Assistant) | Prototype voice assistant with chat, text-to-speech, and reminder features | Python, Flask, JavaScript |
 | [Question Paper Generator](https://github.com/HIMANSHUBISHT7/paper) | Generates exam papers from a syllabus using the Gemini API | Node.js, Express |
 
